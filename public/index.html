@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cosmic Ludo – Chi / Ori</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background: #050514;
+        color: #f8f8ff;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+      }
+      #gallery-link {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.1);
+        color: #f8f8ff;
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        font-size: 13px;
+        text-decoration: none;
+        backdrop-filter: blur(6px);
+        display: none; /* shown only at end-of-game */
+      }
+      #gallery-link:hover {
+        background: rgba(255, 255, 255, 0.2);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- p5 canvas attaches to <body> -->
+    <a id="gallery-link" href="/gallery.html" target="_blank">
+      View Gallery of Journeys
+    </a>
+
+    <!-- p5 + p5.sound from CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/addons/p5.sound.min.js"></script>
+
+    <!-- your game logic -->
+    <script src="sketch.js"></script>
+  </body>
+</html>
